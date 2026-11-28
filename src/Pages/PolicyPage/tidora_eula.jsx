@@ -14,9 +14,9 @@ const TidoraEULA = () => {
         Tidora is free to download and use with basic features. Premium features are available through the following subscription plans:
       </p>
       <ul>
-        <li><strong>Monthly Pro Plan</strong>: $2.99 per month (auto-renewable subscription, renews every 1 month)</li>
-        <li><strong>Annual Pro Plan</strong>: $29.99 per year (auto-renewable subscription, renews every 12 months, price per month: $2.50)</li>
-        <li><strong>Lifetime Plan</strong>: $59.99 one-time payment (non-renewable, permanent access)</li>
+        <li><strong>Monthly Pro Plan</strong>: $1.99 per month (auto-renewable subscription, renews every 1 month)</li>
+        <li><strong>Annual Pro Plan</strong>: $19.99 per year (auto-renewable subscription, renews every 12 months, equivalent to approximately $1.67 per month)</li>
+        <li><strong>Lifetime Plan</strong>: $59.99 one-time purchase (no recurring charge, permanent access)</li>
       </ul>
       
       <p>
@@ -27,6 +27,32 @@ const TidoraEULA = () => {
         <strong>Free Trial:</strong> If applicable, any free trial period will be forfeited when you purchase a subscription plan to that subscription.
       </p>
       
+      <p><strong>Optional ChatGPT Integration</strong></p>
+      <p>
+        These terms also apply to Tidora’s optional connection to ChatGPT through our hosted Model Context Protocol (MCP) service. The integration lets ChatGPT request and explain completed scans from your paired Mac. It is provided by James Thang as part of Tidora and is not an OpenAI product or endorsement. Your use of ChatGPT is also subject to OpenAI’s own terms and policies.
+      </p>
+      <p><strong>Requirements and Availability</strong></p>
+      <p>
+        The connection requires a compatible version of Tidora, verified existing Pro access, browser authorization, and explicit approval on the Mac. To return a scan report, the paired Mac must be awake, online, and running Tidora with a completed, current scan. Available features can depend on your app version, App Store storefront, region, ChatGPT account or workspace, and third-party service availability. The integration is disabled for the China mainland App Store storefront and remains unavailable when the app cannot determine an eligible storefront. Other local Tidora features remain subject to their normal requirements.
+      </p>
+      <p>
+        Purchases and restoration of Pro access take place through the Mac app and Apple’s App Store. The ChatGPT connection does not sell subscriptions or initiate purchases. Access may become unavailable when a subscription expires, a purchase is refunded or revoked, or the service cannot verify your entitlement. Disconnecting the integration does not cancel an App Store subscription; manage subscriptions separately through Apple.
+      </p>
+      <p><strong>Authorized Data and User Control</strong></p>
+      <p>
+        Approving a connection authorizes read access to completed scan summaries and file metadata through our Cloudflare-hosted relay, including filenames and full paths. Authorized requests can page through all findings in a completed scan. Paths can reveal personal or project information. File contents are not provided through these tools. Only connect a Mac and share information you are authorized to access and disclose. The <a href="/policy/tidora">Tidora Privacy Policy</a> explains the data shared, service providers, purchase verification, retention, and your controls.
+      </p>
+      <p>
+        You can stop further local scan sharing using Disconnect in Tidora → Settings → ChatGPT, and manage or revoke the connection in ChatGPT. Disconnection does not erase results already received by OpenAI or other recipients. If Tidora reports that remote revocation is pending, local sharing is disabled and you should follow the app’s retry instructions. You are responsible for keeping your Mac, ChatGPT account, and access credentials secure.
+      </p>
+      <p><strong>Scan and AI Limitations</strong></p>
+      <p>
+        The integration is read-only: its tools do not start scans, read file contents, or delete files. You must perform scans and review and confirm cleanup in Tidora on your Mac. Found sizes are estimates of observed data, not guaranteed recoverable space. Results may be incomplete because of folder permissions, unreadable locations, changing files, or outdated scans. Existing classifications are heuristics and do not establish that a file is safe to remove.
+      </p>
+      <p>
+        ChatGPT generates explanations and suggestions that can be incomplete or incorrect. Review the underlying results and consider whether files are still in use or needed before cleaning. Tidora and ChatGPT do not guarantee a particular amount of recovered space, a performance improvement, or the accuracy of AI advice. Keep appropriate backups before removing data. Nothing in these terms excludes rights or remedies that cannot lawfully be excluded.
+      </p>
+
       <p>
         James Thang is committed to ensuring that Tidora is as useful and efficient as possible. For that reason, we reserve the right to make changes to the app or to charge for its services, at any time and for any reason. We will never charge you for the app or its services without making it very clear to you exactly what you're paying for.
       </p>
@@ -61,12 +87,12 @@ const TidoraEULA = () => {
       </p>
       
       <p>
-        These terms and conditions are effective as of {new Date().toLocaleDateString()}
+        Last updated: <time dateTime="2026-11-28">28 November 2026</time>.
       </p>
       
       <p><strong>Contact Us</strong></p>
       <p>
-        If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at jamesthang1996@gmail.com.
+        If you have any questions or suggestions about my Terms and Conditions, do not hesitate to contact me at <a href="mailto:jamesthang1996@gmail.com">jamesthang1996@gmail.com</a>.
       </p>
       
       <p>
