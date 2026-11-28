@@ -5,7 +5,7 @@ const PolicyVola = () => {
     return (
         <div className="policy">
             <strong>Privacy Policy</strong>
-            <p><strong>Effective Date: November 1, 2026</strong></p>
+            <p><strong>Effective Date: November 28, 2026</strong></p>
             <p>
                 This Privacy Policy explains how Vola, developed by James Thang, handles information when you use the app. The information involved depends on the features you choose to use.
             </p>
@@ -26,17 +26,20 @@ const PolicyVola = () => {
 
             <p><strong>2. Optional Google Gemini Processing</strong></p>
             <p>
-                If you explicitly allow AI data sharing in Vola, the app uses Google Gemini through Firebase AI Logic's Vertex AI backend to generate note summaries, suggested questions, and answers about your notes. For these requests, Vola sends Google the note or transcript text, its title and language when available, and your question and relevant conversation history when applicable. Google processes this text and returns the requested result. Your audio recording is not sent to Gemini for these features.
+                <strong>Note summaries and questions:</strong> If you explicitly allow AI data sharing in Vola, the app uses Google Gemini through Firebase AI Logic's Vertex AI backend to generate note summaries, suggested questions, and answers about your notes. For these requests, Vola sends Google the note or transcript text, its title and language when available, and your question and relevant conversation history when applicable. Google processes this text and returns the requested result. Your audio recording is not sent to Gemini for these note-text features.
             </p>
             <p>
-                Vola asks for your permission before sending this content to Gemini. You can choose to continue without AI and still record and transcribe. You can change your choice or withdraw permission in Settings &gt; AI data sharing. Withdrawing permission stops future Gemini requests; it cannot undo requests already processed by Google. Your choice is stored on your device.
+                <strong>YouTube summaries:</strong> When you request a YouTube summary after allowing AI data sharing, Vola sends the YouTube video URL and summary instructions to Google Gemini through Firebase AI Logic's Gemini Developer API backend. Google accesses and processes the referenced video's content, including audio and video, to generate the summary. This feature supports public and unlisted YouTube videos. An unlisted link is shared with Google when you submit it; do not submit confidential links or content you are not authorized to share for this processing.
+            </p>
+            <p>
+                Vola asks for your permission before sending this content to Gemini. AI data sharing covers both note-text processing and YouTube summary requests. You can choose to continue without AI and still record and transcribe; YouTube summaries require AI processing. You can change your choice or withdraw permission in Settings &gt; AI data sharing. Withdrawing permission stops future Gemini requests; it cannot undo requests already processed by Google. Your choice is stored on your device.
             </p>
 
             <p><strong>3. Services That Receive Information</strong></p>
             <ul>
                 <li><strong>Google Firebase Authentication and Cloud Firestore:</strong> account and profile information needed for sign-in, subscription status, and AI credit features.</li>
                 <li><strong>Google Analytics for Firebase and Firebase Crashlytics:</strong> usage events and diagnostics described above.</li>
-                <li><strong>Google Gemini through Firebase AI Logic:</strong> text sent only after you allow optional AI processing, as described in Section 2.</li>
+                <li><strong>Google Gemini through Firebase AI Logic:</strong> note text and related request context, or a YouTube URL and summary instructions, sent only after you allow optional AI processing. For YouTube summaries, Google also processes the referenced video content, as described in Section 2.</li>
                 <li><strong>Apple Speech services:</strong> audio for imported-media transcription when Apple's speech recognition requires network processing. Apple also handles Sign in with Apple and App Store purchases when you use them.</li>
                 <li><strong>Google Sign-In:</strong> authentication information when you choose Google as your sign-in method.</li>
             </ul>
