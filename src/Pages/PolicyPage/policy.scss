@@ -7,3 +7,35 @@
     padding-bottom: 30px;
 
 }
+
+.metro-atlas-legal {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem;
+    text-align: start;
+    line-height: 1.65;
+}
+
+.metro-atlas-legal h1,
+.metro-atlas-legal h2,
+.metro-atlas-legal h3 {
+    margin: 1.5em 0 0.5em;
+    text-align: start;
+    text-transform: none;
+    letter-spacing: normal;
+    line-height: 1.25;
+}
+
+.metro-atlas-legal h1 {
+    margin-top: 0;
+}
+
+.metro-atlas-legal p + p {
+    margin-top: 0.75em;
+}
+
+.metro-atlas-legal section[lang="vi"] {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid #b8b8b8;
+}
