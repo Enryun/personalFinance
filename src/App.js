@@ -53,6 +53,7 @@ import HorologyStudio from './Pages/AppIntroduction/HorologyStudio/horology.jsx'
 import PolicyHorologyStudio from './Pages/PolicyPage/horology_studio.jsx';
 import OAnQuan from './Pages/AppIntroduction/OAnQuan/o_an_quan';
 import PolicyOAnQuan from './Pages/PolicyPage/o_an_quan';
+import { MetroAtlasPrivacy, MetroAtlasTerms } from './Pages/PolicyPage/metro_atlas';
 import SiteMetadata from './components/SiteMetadata';
 import ProfessionalPage, { NotFound } from './Pages/Professional/ProfessionalPage';
 import { professionalPages } from './Pages/Professional/content';
@@ -70,6 +71,8 @@ function App() {
       <Route exact path='/contact' component={Contact} />
       <Route exact path='/interest-cal' component={InterestPage} />
       <Route exact path='/policy' component={PolicyList} />
+      <Route exact path='/policy/metro-atlas' component={MetroAtlasPrivacy} />
+      <Route exact path='/policy/metro-atlas-eula' component={MetroAtlasTerms} />
       <Route exact path='/policy/sudoku' component={PolicySudoku} />
       <Route exact path='/policy/finance-advisor' component={PolicyFinance} />
       <Route exact path='/sudoku' component={Sudoku} />

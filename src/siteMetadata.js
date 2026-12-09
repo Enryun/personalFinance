@@ -28,6 +28,18 @@ export const profileSchema = {
 };
 export function getMetadata(pathname, search = '') {
   pathname = pathname.replace(/\/+$/, '') || '/';
+  if (pathname === '/policy/metro-atlas' || pathname === '/policy/metro-atlas-eula') {
+    const isPrivacy = pathname === '/policy/metro-atlas';
+    return {
+      title: isPrivacy ? 'Metro Atlas Privacy Policy | James Thang' : 'Metro Atlas Terms of Use | James Thang',
+      description: isPrivacy
+        ? 'How Metro Atlas handles location, saved journeys, analytics, and crash reports on iPhone and iPad.'
+        : 'Terms of use for Metro Atlas, including the Apple standard license and guidance on transit routes and future maps.',
+      url: `${SITE_URL}${pathname}`,
+      language: 'en',
+      alternates: [],
+    };
+  }
   const volaLocale = getVolaLocale(pathname);
   if (volaLocale) {
     const language = volaLocale.code;
