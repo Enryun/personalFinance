@@ -1,3 +1,4 @@
+import { SANDTALES_STORE, copy as sandTalesCopy, isSandTalesPath, sandTalesPath } from './Pages/AppIntroduction/SandTales/content';
 import { HOROLOGY_STORE, horologyContent } from './Pages/AppIntroduction/HorologyStudio/content';
 import { horologyLocales, getHorologyLocale } from './Pages/AppIntroduction/HorologyStudio/locales';
 import { galaxyLocales, getGalaxyLocale } from './Pages/AppIntroduction/GalaxyGallery/locales';
@@ -28,6 +29,22 @@ export const profileSchema = {
 };
 export function getMetadata(pathname, search = '') {
   pathname = pathname.replace(/\/+$/, '') || '/';
+  if (isSandTalesPath(pathname)) {
+    const language = pathname.startsWith('/vi/') ? 'vi' : 'en';
+    const policy = pathname.includes('/policy/');
+    const content = sandTalesCopy[language];
+    const url = SITE_URL + sandTalesPath(language, policy);
+    const image = SITE_URL + '/sandtales/' + language + '-social.png';
+    const alternates = ['en', 'vi', 'x-default'].map(lang => ({ lang, href: SITE_URL + sandTalesPath(lang, policy) }));
+    return {
+      language, url, alternates, image, imageAlt: content.butterfly,
+      title: policy ? `SandTales — ${content.privacy} | James Thang` : content.title,
+      description: policy ? content.policyDescription : content.description,
+      schema: policy ? null : { '@context': 'https://schema.org', '@type': 'SoftwareApplication',
+        name: 'SandTales', url, image, downloadUrl: SANDTALES_STORE, description: content.description, inLanguage: ['en', 'vi'],
+        operatingSystem: 'iOS 17 or later, iPadOS 17 or later', applicationCategory: 'DesignApplication', author: person },
+    };
+  }
   if (pathname === '/policy/metro-atlas' || pathname === '/policy/metro-atlas-eula') {
     const isPrivacy = pathname === '/policy/metro-atlas';
     return {

@@ -1,3 +1,4 @@
+import { isSandTalesPath } from '../../Pages/AppIntroduction/SandTales/content';
 import { getHorologyLocale } from '../../Pages/AppIntroduction/HorologyStudio/locales';
 import { getGalaxyLocale } from '../../Pages/AppIntroduction/GalaxyGallery/locales';
 import { isOAnQuanPath } from '../../Pages/AppIntroduction/OAnQuan/locales';
@@ -8,7 +9,7 @@ import './footer.styles.scss';
 
 const Footer = () => {
     const { pathname } = useLocation();
-    if (getHorologyLocale(pathname) || getGalaxyLocale(pathname) || isOAnQuanPath(pathname) || getVolaLocale(pathname) || ['/folio', '/galaxy-gallery'].includes(pathname.replace(/\/+$/, ''))) return null;
+    if (isSandTalesPath(pathname) || getHorologyLocale(pathname) || getGalaxyLocale(pathname) || isOAnQuanPath(pathname) || getVolaLocale(pathname) || ['/folio', '/galaxy-gallery'].includes(pathname.replace(/\/+$/, ''))) return null;
     const editorial = pathname === '/' || pathname === '/contact' || pathname.startsWith('/vi/') || ['/about', '/ios-consulting', '/swiftui-training', '/books'].includes(pathname) || pathname.startsWith('/case-studies/') || pathname.startsWith('/articles');
     return (
         <footer className={`footer${editorial ? ' editorial-footer' : ''}`}>
