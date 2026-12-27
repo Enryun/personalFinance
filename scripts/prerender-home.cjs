@@ -85,7 +85,7 @@ function renderRoute(route, notFound = false) {
   }
   if (route === '/') {
     if (doc.title !== HOME_TITLE) throw new Error('Incorrect home title');
-    for (const project of projects) if (!doc.querySelector(`a[href="${project.route}"]`)) throw new Error(`Missing project link ${project.route}`);
+    for (const project of projects) if (!doc.querySelector(`a[href="${new URL(getMetadata(project.route).url).pathname}"]`)) throw new Error(`Missing project link ${project.route}`);
   }
   return '<!DOCTYPE html>\n' + doc.documentElement.outerHTML;
 }

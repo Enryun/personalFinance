@@ -19,7 +19,7 @@ export const HOME_DESCRIPTION = 'James Thang is an iOS specialist, SwiftUI instr
 export const person = {
   '@type': 'Person', '@id': `${SITE_URL}/#person`, name: 'James Thang',
   alternateName: ['Dương Đình Bảo Thăng', 'Dương Đình Bảo (James) Thăng', 'Duong Dinh Bao (James) Thang', 'Thăng Dương'],
-  url: `${SITE_URL}/about`, jobTitle: 'iOS developer, SwiftUI instructor, and technical author',
+  url: `${SITE_URL}/about/`, jobTitle: 'iOS developer, SwiftUI instructor, and technical author',
   description: 'Independent iOS and macOS developer specializing in SwiftUI and UIKit, technical author, and SwiftUI course instructor.',
   sameAs: ['https://www.linkedin.com/in/jamesthang/'],
   knowsAbout: ['iOS development', 'macOS development', 'Swift', 'SwiftUI', 'UIKit', 'React Native', 'Firebase', 'Codex', 'Claude Code', 'Cursor'],
@@ -52,7 +52,7 @@ export function getMetadata(pathname, search = '') {
       description: isPrivacy
         ? 'How Metro Atlas handles location, saved journeys, analytics, and crash reports on iPhone and iPad.'
         : 'Terms of use for Metro Atlas, including the Apple standard license and guidance on transit routes and future maps.',
-      url: `${SITE_URL}${pathname}`,
+      url: `${SITE_URL}${pathname}/`,
       language: 'en',
       alternates: [],
     };
@@ -165,7 +165,7 @@ export function getMetadata(pathname, search = '') {
   const page = professionalPages[pathname];
   const project = projects.find(item => item.route === pathname);
   const languageQuery = pathname.includes('o-an-quan') && new URLSearchParams(search).get('lang') === 'en' ? '?lang=en' : '';
-  const url = `${SITE_URL}${pathname}${languageQuery}`;
+  const url = `${SITE_URL}${pathname === '/' ? '/' : pathname + '/'}${languageQuery}`;
   const language = pathname.startsWith('/vi/') || (pathname.includes('o-an-quan') && !languageQuery) ? 'vi' : 'en';
   const oq = pathname.includes('o-an-quan') ? (pathname.startsWith('/policy/') ? policyCopy : gameCopy)[language] : null;
   const policyName = pathname.startsWith('/policy/') ? pathname.split('/').pop().split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ') : '';
@@ -183,6 +183,6 @@ export function getMetadata(pathname, search = '') {
     if (page.course) graph.push({ '@type': 'Course', '@id': `${publisherLinks.course}#course`, name: 'SwiftUI Essentials: Kickstart Your iOS Development Journey', description: 'An English-language introduction to SwiftUI interface building, layout, state management, navigation, and MVVM.', inLanguage: 'en', url: publisherLinks.course, provider: { '@id': person['@id'] } });
     schema = { '@context': 'https://schema.org', '@graph': graph };
   }
-  const alternates = page && page.translation ? [{ lang: language, href: url }, { lang: language === 'vi' ? 'en' : 'vi', href: `${SITE_URL}${page.translation}` }, { lang: 'x-default', href: `${SITE_URL}${language === 'vi' ? page.translation : pathname}` }] : [];
+  const alternates = page && page.translation ? [{ lang: language, href: url }, { lang: language === 'vi' ? 'en' : 'vi', href: `${SITE_URL}${page.translation}/` }, { lang: 'x-default', href: `${SITE_URL}${language === 'vi' ? page.translation : pathname}/` }] : [];
   return { title, description, url, language, schema, alternates };
 }

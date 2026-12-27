@@ -8,8 +8,8 @@ import { useLocation } from 'react-router-dom';
 import './footer.styles.scss';
 
 const Footer = () => {
-    const { pathname } = useLocation();
-    if (isSandTalesPath(pathname) || getHorologyLocale(pathname) || getGalaxyLocale(pathname) || isOAnQuanPath(pathname) || getVolaLocale(pathname) || ['/folio', '/galaxy-gallery'].includes(pathname.replace(/\/+$/, ''))) return null;
+    const pathname = useLocation().pathname.replace(/\/+$/, '') || '/';
+    if (isSandTalesPath(pathname) || getHorologyLocale(pathname) || getGalaxyLocale(pathname) || isOAnQuanPath(pathname) || getVolaLocale(pathname) || ['/folio', '/galaxy-gallery'].includes(pathname)) return null;
     const editorial = pathname === '/' || pathname === '/contact' || pathname.startsWith('/vi/') || ['/about', '/ios-consulting', '/swiftui-training', '/books'].includes(pathname) || pathname.startsWith('/case-studies/') || pathname.startsWith('/articles');
     return (
         <footer className={`footer${editorial ? ' editorial-footer' : ''}`}>

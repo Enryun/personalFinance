@@ -34,7 +34,7 @@ const SudokuZen = () => {
 
             {/* Policy Link */}
             <div className="policy-link-container">
-                <Link to="/policy/sudoku-zen" className="policy-link">
+                <Link to="/policy/sudoku-zen/" className="policy-link">
                     Privacy Policy & Terms of Service
                 </Link>
             </div>

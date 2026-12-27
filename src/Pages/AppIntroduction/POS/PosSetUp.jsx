@@ -101,7 +101,7 @@ const PosSetUp = () => {
             
             <h2 className="pos-small-title">9. Remotely Control from other Devices</h2>
             <h4 className="pos-h4">Once you Sign up and upgrade to Premium, you can view History Record of your Business from other Devices</h4>
-            <h4 className="pos-h4">Go to AppStore and Download <Link className="link" to='/ucoffee-remote'>Coffee Record</Link></h4>
+            <h4 className="pos-h4">Go to AppStore and Download <Link className="link" to='/ucoffee-remote/'>Coffee Record</Link></h4>
         </div>
 
 

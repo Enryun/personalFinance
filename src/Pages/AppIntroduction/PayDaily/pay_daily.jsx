@@ -20,7 +20,7 @@ const PayDaily = () => {
                 
                 {/* Policy Link */}
                 <div className="policy-link-container">
-                    <Link to="/policy/pay-daily" className="policy-link">
+                    <Link to="/policy/pay-daily/" className="policy-link">
                         Privacy Policy & Terms of Service
                     </Link>
                 </div>

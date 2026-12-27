@@ -81,7 +81,7 @@ const PolicyVola = () => {
                 Email: <a href="mailto:jamesthang1996@gmail.com">jamesthang1996@gmail.com</a>
             </p>
             <p>
-                <strong>Terms &amp; Conditions:</strong> For the terms of service and end-user license agreement, see our <a href="/policy/vola-eula" target="_blank" rel="noopener noreferrer">Terms &amp; Conditions</a>.
+                <strong>Terms &amp; Conditions:</strong> For the terms of service and end-user license agreement, see our <a href="/policy/vola-eula/" target="_blank" rel="noopener noreferrer">Terms &amp; Conditions</a>.
             </p>
         </div>
     );

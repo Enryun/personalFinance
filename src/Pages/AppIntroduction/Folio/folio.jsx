@@ -74,12 +74,12 @@ const Folio = () => (
         <article><h3>Research and study notes</h3><p>Organize related notes with folders and tags, then explore links between them in Link Map.</p></article>
         <article><h3>Personal writing</h3><p>Draft in Markdown, check the preview, and refine your wording with local writing assistance.</p></article>
       </div></section>
-      <section className="folio-privacy" aria-labelledby="folio-privacy-heading"><h2 id="folio-privacy-heading">Local notes. Clear privacy boundaries.</h2><p>Your library is stored on your device, and the Writing Assistant processes text with a local model. You do not need an account for core editing, organizing, or search. Network features include Git imports, model downloads, purchases, and usage analytics. The App Store also declares diagnostic data.</p><Link to="/policy/folio">Read the privacy policy →</Link></section>
+      <section className="folio-privacy" aria-labelledby="folio-privacy-heading"><h2 id="folio-privacy-heading">Local notes. Clear privacy boundaries.</h2><p>Your library is stored on your device, and the Writing Assistant processes text with a local model. You do not need an account for core editing, organizing, or search. Network features include Git imports, model downloads, purchases, and usage analytics. The App Store also declares diagnostic data.</p><Link to="/policy/folio/">Read the privacy policy →</Link></section>
       <section className="faq" aria-labelledby="folio-faq"><h2 id="folio-faq">Questions about Folio</h2><div className="faq-grid">{questions.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div></section>
       <section className="folio-final-cta"><h2>Your Markdown, connected</h2><p>Make room for your notes and project docs on iPhone and Mac.</p><StoreBadge /></section>
     </main>
     <figure className="folio-download-qr"><a href={FOLIO_STORE} aria-label="Open Folio on the App Store"><div className="folio-qr-art"><img src="/folio/download-qr.svg" alt="QR code linking to Folio on the App Store" width="216" height="216" /><img className="folio-qr-logo" src="/folio/qr-logo.webp" alt="" width="192" height="192" /></div></a><figcaption>Your Markdown, connected</figcaption></figure>
-    <footer className="folio-footer"><Link to="/">Made by James Thang</Link><Link to="/policy/folio">Privacy policy</Link></footer>
+    <footer className="folio-footer"><Link to="/">Made by James Thang</Link><Link to="/policy/folio/">Privacy policy</Link></footer>
   </div>
 );
 export default Folio;

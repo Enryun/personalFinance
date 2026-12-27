@@ -18,7 +18,7 @@ const PolicyTidora = () => {
                 <li><strong>Lifetime Plan</strong>: $59.99 one-time purchase (no recurring charge, permanent access)</li>
             </ul>
             <p>
-                Subscription payments are processed through Apple's App Store and are subject to Apple's standard payment terms. You can manage and cancel your subscriptions through your App Store account settings. For more details about subscription terms, renewal, and cancellation, please review our <a href="/policy/tidora-eula" target="_blank" rel="noopener noreferrer">Terms of Use (EULA)</a>.
+                Subscription payments are processed through Apple's App Store and are subject to Apple's standard payment terms. You can manage and cancel your subscriptions through your App Store account settings. For more details about subscription terms, renewal, and cancellation, please review our <a href="/policy/tidora-eula/" target="_blank" rel="noopener noreferrer">Terms of Use (EULA)</a>.
             </p>
             
             <p>
@@ -34,7 +34,7 @@ const PolicyTidora = () => {
             </p> <p>
                 The terms used in this Privacy Policy have the same meanings
                 as in our Terms and Conditions (EULA), which is accessible at
-                <a href="/policy/tidora-eula" target="_blank" rel="noopener noreferrer">/policy/tidora-eula</a> unless otherwise defined in this Privacy Policy.
+                <a href="/policy/tidora-eula/" target="_blank" rel="noopener noreferrer">/policy/tidora-eula</a> unless otherwise defined in this Privacy Policy.
             </p>
 
             <p><strong>Local Scans and File Access</strong></p>
@@ -124,7 +124,7 @@ const PolicyTidora = () => {
             
             <p><strong>Terms of Use (EULA)</strong></p>
             <p>
-                For information about subscriptions, terms of service, and end-user license agreement, please review our <a href="/policy/tidora-eula" target="_blank" rel="noopener noreferrer">Terms of Use (EULA)</a>.
+                For information about subscriptions, terms of service, and end-user license agreement, please review our <a href="/policy/tidora-eula/" target="_blank" rel="noopener noreferrer">Terms of Use (EULA)</a>.
             </p>
             
             <p><strong>Contact Us</strong></p> <p>

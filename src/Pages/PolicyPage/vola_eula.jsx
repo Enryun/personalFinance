@@ -97,7 +97,7 @@ const VolaEULA = () => {
       </p>
       
       <p>
-        <strong>Privacy Policy:</strong> For information about how we collect, use, and protect your data, please review our <a href="/policy/vola" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
+        <strong>Privacy Policy:</strong> For information about how we collect, use, and protect your data, please review our <a href="/policy/vola/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
       </p>
     </div>
   );

@@ -75,10 +75,10 @@ const Tidora = () => {
             <footer className="footer">
                 <div className="footer-content">
                     <div style={{ display: 'flex', gap: '1.5rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-                        <Link to="/policy/tidora" className="tidora-policy-link">
+                        <Link to="/policy/tidora/" className="tidora-policy-link">
                             Privacy Policy
                         </Link>
-                        <Link to="/policy/tidora-eula" className="tidora-policy-link">
+                        <Link to="/policy/tidora-eula/" className="tidora-policy-link">
                             Terms of Use (EULA)
                         </Link>
                     </div>
