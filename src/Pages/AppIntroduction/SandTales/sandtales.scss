@@ -1,0 +1,114 @@
+@font-face {
+  font-family: SandTales;
+  src: url('./assets/Alegreya-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+
+.sandtales {
+  background: #fcf7ea url('./assets/paper.webp') repeat;
+  color: #452919;
+  font: 1.15rem/1.6 Georgia, serif;
+  min-height: 100vh;
+  padding-inline: 6%;
+  --ink: #234528;
+  --rule: 1px solid #64391540;
+  --display: SandTales, Georgia, serif;
+  header, main, footer { width: min(100%, 1140px); margin: auto; }
+  header, footer, nav, .st-brand { display: flex; align-items: center; gap: 1.25rem; }
+  header, footer { justify-content: space-between; flex-wrap: wrap; padding: 1.3rem 0; }
+  header { border-bottom: var(--rule); }
+  footer { border-top: var(--rule); font-size: 1rem; }
+  a { color: var(--ink); text-underline-offset: .25em; }
+  a:hover { color: #96401a; }
+  a:focus-visible { outline: 3px solid #246059; outline-offset: 5px; }
+  nav, footer { a { display: inline-flex; align-items: center; min-height: 44px; } }
+  nav { font-size: 1rem; }
+  nav a:not([aria-current]) { color: #694f40; text-decoration: none; }
+  nav a[aria-current] { font-weight: bold; }
+  .st-brand { font: 700 2rem var(--display); color: inherit; text-decoration: none; gap: .65rem; }
+  .st-brand img { border-radius: 23%; }
+  h1, h2, h3 {
+    font: 700 clamp(2.3rem, 4vw, 3.6rem)/1.08 var(--display);
+    color: inherit; text-transform: none; letter-spacing: normal; margin: 0; text-wrap: balance;
+  }
+  h1 { text-align: left; font-size: clamp(3rem, 6.3vw, 5.8rem); margin-block: .8rem 1.4rem; }
+  .st-kicker { font: 600 .94rem/1.5 system-ui, sans-serif; color: var(--ink); }
+  .st-hero {
+    display: grid; grid-template-columns: 44% 56%; align-items: center;
+    padding-block: clamp(3rem, 7vw, 6rem);
+    img { width: 100%; height: auto; }
+    p:not(.st-kicker) { max-width: 44ch; font-size: 1.25rem; }
+  }
+  .st-brush {
+    display: inline-flex; justify-content: center; align-items: center; gap: 1rem;
+    min-height: 78px; min-width: min(290px, 100%); padding: 1rem 2rem; margin-top: 1.5rem;
+    background: url('./assets/brush.webp') center/100% 100% no-repeat;
+    font: 700 1.4rem var(--display); text-decoration: none; color: #fff9e8;
+    &:hover { color: #ffe59f; }
+  }
+  #sketchbook { padding-block: 3.5rem; border-block: var(--rule); }
+  ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; list-style: none; margin-top: 3rem; }
+  li {
+    text-align: center; min-width: 0;
+    img { width: min(100%, 238px); height: auto; border: 5px solid #37261e; border-radius: 15% / 7%; box-shadow: 0 10px 25px #42280e20; }
+    h3 { margin: 1.3rem 0 .6rem; font-size: 1.65rem; }
+    p { font-size: 1.04rem; }
+  }
+  .st-help {
+    position: relative; text-align: center; padding: 4rem 0;
+    background: url('./assets/flowers.webp') bottom right / min(17%, 170px) no-repeat;
+    p { margin: 1rem auto 0; max-width: 36ch; }
+    .st-kicker { margin-top: 2rem; max-width: none; }
+  }
+  article {
+    max-width: 710px; margin: auto; padding: 3rem 0 5rem;
+    h1 { font-size: clamp(2.6rem, 5vw, 4rem); }
+    h2 { font-size: 1.9rem; text-align: left; margin: 2.2rem 0 .6rem; }
+    .st-kicker { margin-bottom: 1.4rem; }
+  }
+  @media (max-width: 900px) {
+    ol { grid-template-columns: repeat(2, 1fr); }
+    .st-hero { grid-template-columns: 1fr; text-align: center; padding: 2.5rem 0; }
+    .st-hero img { grid-row: 1; max-width: 455px; margin: 0 auto 1.5rem; }
+    .st-hero p { margin: auto; }
+    .st-hero h1 { text-align: center; }
+    .st-help { background: none; }
+  }
+  @media (max-width: 590px) {
+    header, footer { gap: .5rem; padding-block: .9rem; }
+    footer { flex-direction: column; }
+    nav { gap: .75rem; font-size: .92rem; }
+    .st-brand { font-size: 1.55rem; gap: .4rem; }
+    .st-brand img { width: 35px; height: 35px; }
+    .st-hero p:not(.st-kicker) { font-size: 1.1rem; }
+    ol { grid-template-columns: 1fr; margin-top: 2rem; gap: 3rem; }
+    li p { max-width: 34ch; margin: auto; }
+  }
+}
+
+.st-download-qr { display: none; }
+
+@media (min-width: 1024px) and (min-height: 601px) {
+  .sandtales.st-marketing {
+    padding-right: max(6%, min(240px, 100vw - 800px));
+    .st-download-qr {
+      display: block;
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 15;
+      width: 196px;
+      padding: 8px 8px 15px;
+      border-radius: 22px;
+      background: white;
+      box-shadow: 0 10px 32px #45291920;
+      text-align: center;
+      text-decoration: none;
+      font: 650 .8125rem/1.5 system-ui, sans-serif;
+      span { display: grid; place-items: center; }
+      img { grid-area: 1 / 1; }
+      img:last-child { border-radius: 9px; box-shadow: 0 0 0 3px white; }
+    }
+  }
+}

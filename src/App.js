@@ -47,6 +47,8 @@ import PolicyBattleShipPirateWar from './Pages/PolicyPage/battle_ship_pirate_war
 import Vola from './Pages/AppIntroduction/Vola/vola.jsx';
 import PolicyVola from './Pages/PolicyPage/vola.jsx';
 import VolaEULA from './Pages/PolicyPage/vola_eula.jsx';
+import SandTales from './Pages/AppIntroduction/SandTales/sandtales';
+import SandTalesPrivacy from './Pages/PolicyPage/sandtales';
 import PocketBloom from './Pages/AppIntroduction/PocketBloom/pocket_bloom.jsx';
 import PolicyPocketBloom from './Pages/PolicyPage/pocket_bloom.jsx';
 import HorologyStudio from './Pages/AppIntroduction/HorologyStudio/horology.jsx';
@@ -109,6 +111,10 @@ function App() {
       {volaLocales.map(locale => <Route exact path={locale.path.replace(/\/$/, '')} component={Vola} key={locale.code} />)}
       <Route exact path='/policy/vola' component={PolicyVola} />
       <Route exact path='/policy/vola-eula' component={VolaEULA} />
+      <Route exact path='/sandtales' component={SandTales} />
+      <Route exact path='/vi/sandtales' component={SandTales} />
+      <Route exact path='/policy/sandtales' component={SandTalesPrivacy} />
+      <Route exact path='/vi/policy/sandtales' component={SandTalesPrivacy} />
       <Route exact path='/pocket-bloom' component={PocketBloom} />
       <Route exact path='/policy/pocket-bloom' component={PolicyPocketBloom} />
       {horologyLocales.map(locale => <Route exact path={locale.path.replace(/\/$/, '')} component={HorologyStudio} key={locale.code} />)}

@@ -1,5 +1,11 @@
 export const projects = [
         {
+            title: 'SandTales',
+            route: '/sandtales/',
+            story: 'Make Vietnamese sand paintings on iPhone and iPad',
+            icon: require('../../Image/SandTales.webp')
+        },
+        {
             title: 'Ô Ăn Quan: Trò chơi dân gian',
             route: '/o-an-quan',
             story: 'Ô ăn quan trên iPhone và iPad: Một vòng quê nhà, chơi offline và rủ bạn cùng chơi',
