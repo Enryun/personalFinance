@@ -26,7 +26,7 @@ export function MetroAtlasPrivacy() {
       <h2>Retention and your choices</h2>
       <p>Google Analytics event data is subject to the retention settings of the applicable analytics property. Firebase documents a 90-day retention period for Crashlytics stack traces and associated identifiers before removal begins. We keep support emails for as long as needed to handle the request and maintain necessary records.</p>
       <p>You can revoke location access under iOS Settings → Privacy &amp; Security → Location Services → Metro Atlas. For privacy questions or to withdraw consent or request access to or deletion of information we hold, email <a href={`mailto:${supportEmail}`}>{supportEmail}</a>. Include enough detail for us to locate the relevant records.</p>
-      <p><Link to="/policy/metro-atlas-eula">Metro Atlas Terms of Use</Link></p>
+      <p><Link to="/policy/metro-atlas-eula/">Metro Atlas Terms of Use</Link></p>
 
       <section lang="vi" id="tieng-viet" aria-labelledby="metro-atlas-privacy-vi">
         <h2 id="metro-atlas-privacy-vi">Chính sách quyền riêng tư của Metro Atlas</h2>
@@ -43,7 +43,7 @@ export function MetroAtlasPrivacy() {
         <h3>Thời gian lưu dữ liệu và quyền của bạn</h3>
         <p>Thời gian lưu dữ liệu sự kiện Google Analytics phụ thuộc vào cài đặt của thuộc tính Analytics tương ứng. Theo Firebase, Crashlytics lưu dấu vết lỗi và mã định danh liên quan trong 90 ngày trước khi bắt đầu xóa. Chúng tôi giữ email hỗ trợ trong thời gian cần để xử lý yêu cầu và lưu hồ sơ cần thiết.</p>
         <p>Bạn có thể tắt quyền truy cập vị trí trong Cài đặt iOS → Quyền riêng tư &amp; Bảo mật → Dịch vụ định vị → Metro Atlas. Nếu muốn hỏi về quyền riêng tư, rút lại sự đồng ý, yêu cầu xem hoặc xóa thông tin do chúng tôi lưu giữ, hãy gửi email đến <a href={`mailto:${supportEmail}`}>{supportEmail}</a> và cung cấp đủ thông tin để chúng tôi xác định dữ liệu liên quan.</p>
-        <p><Link to="/policy/metro-atlas-eula">Điều khoản sử dụng Metro Atlas</Link></p>
+        <p><Link to="/policy/metro-atlas-eula/">Điều khoản sử dụng Metro Atlas</Link></p>
       </section>
     </main>
   );
@@ -57,14 +57,14 @@ export function MetroAtlasTerms() {
       <p>The App Store license for Metro Atlas is governed by <a href={appleLicense}>Apple’s standard End User License Agreement</a> unless a separate license is provided through the App Store.</p>
       <h2>Trip plans and future maps</h2>
       <p>Suggested routes and journey times are estimates. Check current service, fares, access, and disruptions with the relevant transport operator before traveling. Future maps show proposals and plans that can change, including line alignments, station locations, and opening dates.</p>
-      <p>Some features rely on internet access or third-party services. For questions about the app, email <a href={`mailto:${supportEmail}`}>{supportEmail}</a>. See the <Link to="/policy/metro-atlas">Metro Atlas Privacy Policy</Link> for how the app handles data.</p>
+      <p>Some features rely on internet access or third-party services. For questions about the app, email <a href={`mailto:${supportEmail}`}>{supportEmail}</a>. See the <Link to="/policy/metro-atlas/">Metro Atlas Privacy Policy</Link> for how the app handles data.</p>
 
       <section lang="vi" id="tieng-viet" aria-labelledby="metro-atlas-terms-vi">
         <h2 id="metro-atlas-terms-vi">Điều khoản sử dụng Metro Atlas</h2>
         <p>Giấy phép sử dụng Metro Atlas trên App Store áp dụng <a href={appleLicense}>Thỏa thuận cấp phép người dùng cuối tiêu chuẩn của Apple</a>, trừ khi App Store cung cấp thỏa thuận riêng.</p>
         <h3>Lộ trình và bản đồ quy hoạch</h3>
         <p>Lộ trình và thời gian di chuyển chỉ mang tính tham khảo. Trước khi đi, hãy kiểm tra lịch chạy, giá vé, lối ra vào và các thay đổi dịch vụ với đơn vị vận hành. Bản đồ quy hoạch thể hiện các phương án có thể thay đổi, bao gồm hướng tuyến, vị trí nhà ga và thời điểm đưa vào khai thác.</p>
-        <p>Một số tính năng cần kết nối Internet hoặc sử dụng dịch vụ bên thứ ba. Nếu có câu hỏi về ứng dụng, hãy gửi email đến <a href={`mailto:${supportEmail}`}>{supportEmail}</a>. Xem <Link to="/policy/metro-atlas">Chính sách quyền riêng tư của Metro Atlas</Link> để biết cách ứng dụng xử lý dữ liệu.</p>
+        <p>Một số tính năng cần kết nối Internet hoặc sử dụng dịch vụ bên thứ ba. Nếu có câu hỏi về ứng dụng, hãy gửi email đến <a href={`mailto:${supportEmail}`}>{supportEmail}</a>. Xem <Link to="/policy/metro-atlas/">Chính sách quyền riêng tư của Metro Atlas</Link> để biết cách ứng dụng xử lý dữ liệu.</p>
       </section>
     </main>
   );

@@ -26,7 +26,7 @@ const Pos = () => {
             </div>
             
             <div className="pos_block">
-                <h2>Easy to Use and <Link className="link" to='/ucoffee-setup'>Set Up</Link></h2>
+                <h2>Easy to Use and <Link className="link" to='/ucoffee-setup/'>Set Up</Link></h2>
                 <div className="gradient-border" id="box">
                     <img decoding="async" src={screenshot3} alt="" className="other_image" />
 
@@ -51,11 +51,11 @@ const Pos = () => {
                 <a href="https://apps.apple.com/app/id1529449644?fbclid=IwAR2I0YNm3eYD8i6E-y2pQWpGnGtfaMNTA5EjsqgM5REU3MRlyN-Lq29nKQY" target="_blank" rel="noopener noreferrer">
                     <img decoding="async" className="appstore" alt="AppStore" src={appstore}/>
                 </a>
-                <h3>Already Downloaded. Go to <Link to='/ucoffee-setup' className="link">Set Up</Link></h3>
+                <h3>Already Downloaded. Go to <Link to='/ucoffee-setup/' className="link">Set Up</Link></h3>
 
                 {/* Policy Link */}
                 <div className="policy-link-container">
-                    <Link to="/policy/ucoffee" className="policy-link">
+                    <Link to="/policy/ucoffee/" className="policy-link">
                         Privacy Policy & Terms of Service
                     </Link>
                 </div>

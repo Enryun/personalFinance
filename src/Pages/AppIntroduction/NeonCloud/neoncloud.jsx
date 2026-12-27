@@ -19,7 +19,7 @@ const NeonCloud = () => {
 
                 {/* Policy Link */}
                 <div className="policy-link-container">
-                    <Link to="/policy/neon-cloud" className="policy-link">
+                    <Link to="/policy/neon-cloud/" className="policy-link">
                         Privacy Policy & Terms of Service
                     </Link>
                 </div>

@@ -182,7 +182,7 @@ export default function GalaxyGallery() {
       </figure>
       <footer className="galaxy-footer galaxy-container">
         <Link to="/">{c.madeBy}</Link>
-        <Link to="/policy/galaxy-gallery">{c.privacy}</Link>
+        <Link to="/policy/galaxy-gallery/">{c.privacy}</Link>
         <a href="mailto:jamesthang1996@gmail.com">{c.support}</a>
       </footer>
     </div>

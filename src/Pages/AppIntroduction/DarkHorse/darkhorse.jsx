@@ -19,7 +19,7 @@ const DarkHorse = () => {
 
                 {/* Policy Link */}
                 <div className="policy-link-container">
-                    <Link to="/policy/dark-horse" className="policy-link">
+                    <Link to="/policy/dark-horse/" className="policy-link">
                         Privacy Policy & Terms of Service
                     </Link>
                 </div>

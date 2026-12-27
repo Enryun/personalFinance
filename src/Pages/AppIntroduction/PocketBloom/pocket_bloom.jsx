@@ -229,7 +229,7 @@ const PocketBloom = () => {
 
             <footer className="footer">
                 <div className="footer-content">
-                    <Link to="/policy/pocket-bloom" className="privacy-policy-link">
+                    <Link to="/policy/pocket-bloom/" className="privacy-policy-link">
                         Privacy Policy & Terms of Service
                     </Link>
                 </div>

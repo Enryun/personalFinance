@@ -22,7 +22,7 @@ const POS_remote = () => {
 
             <div className="pos_block">
                 <ul>
-                    <li>Use the same Email & Password from <Link className="link" to='/u-coffee'>UCoffee</Link> to Log In</li>
+                    <li>Use the same Email & Password from <Link className="link" to='/u-coffee/'>UCoffee</Link> to Log In</li>
                     <li>Simple UI/ UX</li>
                     <li>Easy to use</li>
                 </ul>
@@ -45,7 +45,7 @@ const POS_remote = () => {
                     <li>Summarize number of Item purchases</li>
                     <li>History look up</li>
                     <li>Better managing Inventory</li>
-                    <li>required Premium member in <Link className="link" to='/u-coffee'>UCoffee</Link></li>
+                    <li>required Premium member in <Link className="link" to='/u-coffee/'>UCoffee</Link></li>
                 </ul>
                 <img decoding="async" src={screenshot1} alt="" className="other_image" />
             </div>
@@ -58,7 +58,7 @@ const POS_remote = () => {
 
                 {/* Policy Link */}
                 <div className="policy-link-container">
-                    <Link to="/policy/ucoffee-eula" className="policy-link">
+                    <Link to="/policy/ucoffee-eula/" className="policy-link">
                         Privacy Policy & Terms of Service
                     </Link>
                 </div>

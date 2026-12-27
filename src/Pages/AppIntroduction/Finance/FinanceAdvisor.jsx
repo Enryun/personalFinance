@@ -37,7 +37,7 @@ const FinanceAdvisor = () => {
 
             {/* Policy Link */}
             <div className="policy-link-container">
-                <Link to="/policy/finance-advisor" className="policy-link">
+                <Link to="/policy/finance-advisor/" className="policy-link">
                     Privacy Policy & Terms of Service
                 </Link>
             </div>

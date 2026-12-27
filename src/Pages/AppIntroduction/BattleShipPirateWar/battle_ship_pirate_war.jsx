@@ -239,7 +239,7 @@ const BattleShipPirateWar = () => {
             {/* Footer */}
             <footer className="footer">
                 <div className="footer-content">
-                    <Link to="/policy/battle-ship-pirate-war" className="privacy-policy-link">
+                    <Link to="/policy/battle-ship-pirate-war/" className="privacy-policy-link">
                         Privacy Policy & Terms of Service
                     </Link>
                 </div>

@@ -32,7 +32,7 @@ const RandomRover = () => {
 
         {/* Policy Link */}
         <div className="policy-link-container">
-            <Link to="/policy/random-rover" className="policy-link">
+            <Link to="/policy/random-rover/" className="policy-link">
                 Privacy Policy & Terms of Service
             </Link>
         </div>
